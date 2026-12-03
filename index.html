@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ArteFacto, banda argentina. Escuchá Vendaval y conocé a sus integrantes.">
+  <meta name="theme-color" content="#12100e">
+  <title>ArteFacto</title>
+  <link rel="stylesheet" href="./estilos.css">
+  <script src="./sitio.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Ir al contenido</a>
+  <header class="header" id="inicio">
+    <div class="wrap header-inner">
+      <nav aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#banda">La banda</a>
+        <a href="#musica">Música</a>
+        <a href="#ep">EP</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="wrap hero-inner">
+        <h1 id="titulo">
+          <img class="logo hero-logo" src="./artefacto_logo.jpeg" alt="ArteFacto" width="1254" height="1254" fetchpriority="high">
+        </h1>
+        <div class="actions">
+          <a class="button primary" href="#musica">Escuchanos <span aria-hidden="true">▶</span></a>
+          <a class="button outline" href="#banda">La banda</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band" id="banda" aria-labelledby="titulo-banda">
+      <div class="wrap band-grid">
+        <div>
+          <p class="label"><span aria-hidden="true">02 / </span>La banda</p>
+          <h2 id="titulo-banda">Quiénes somos</h2>
+        </div>
+        <ul class="members">
+          <li><strong>Agustín</strong><span>Guitarra y voz</span></li>
+          <li><strong>Federico</strong><span>Guitarra y coros</span></li>
+          <li><strong>Fernando</strong><span>Bajo</span></li>
+          <li><strong>Alan</strong><span>Batería</span></li>
+          <li><strong>Pol</strong><span>Teclados</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section music" id="musica" aria-labelledby="titulo-musica">
+      <div class="wrap music-grid">
+        <div>
+          <p class="label"><span aria-hidden="true">03 / </span>Música</p>
+          <h2 id="titulo-musica">Vendaval</h2>
+          <p class="description">Grabación multipista de ensayo.</p>
+          <a class="text-link" href="https://www.youtube.com/watch?v=_cQc6k-ebRM">Ver en YouTube <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="video">
+          <div class="player">
+            <div class="poster">
+              <img src="https://i.ytimg.com/vi/_cQc6k-ebRM/mqdefault.jpg" alt="" width="320" height="180" loading="lazy">
+              <a class="play" href="https://www.youtube.com/watch?v=_cQc6k-ebRM" aria-label="Reproducir Vendaval">
+                <span aria-hidden="true"></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section ep" id="ep" aria-labelledby="titulo-ep">
+      <div class="wrap ep-grid">
+        <div>
+          <p class="label"><span aria-hidden="true">04 / </span>En el estudio</p>
+          <h2 id="titulo-ep">Primer EP</h2>
+          <p class="description">En grabación.</p>
+        </div>
+        <figure class="gallery">
+          <img src="./estudio-ampli.webp" alt="Amplificador" width="179" height="167" loading="lazy">
+          <img src="./estudio-microfono.webp" alt="Micrófono de estudio" width="178" height="167" loading="lazy">
+          <img src="./estudio-consola.webp" alt="Consola de mezcla" width="178" height="167" loading="lazy">
+          <figcaption>Imágenes ilustrativas</figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section contact" id="contacto" aria-labelledby="titulo-contacto">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="label"><span aria-hidden="true">05 / </span>Contacto</p>
+        <h2 id="titulo-contacto">Seguinos</h2>
+        <p class="description">Encontranos en nuestras redes.</p>
+      </div>
+      <ul class="social">
+        <li><a href="https://www.instagram.com/artefacto.musica/" aria-label="Instagram de ArteFacto, @artefacto.musica"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"/></svg>@artefacto.musica</a></li>
+        <li><a href="https://www.youtube.com/@ArteFactoMusica-l6u" aria-label="Canal oficial de ArteFacto en YouTube"><svg aria-hidden="true" viewBox="0 0 30 22"><rect width="30" height="22" rx="6" fill="currentColor"/><path d="M12 6.5v9l8-4.5z" fill="#120e0a"/></svg>YouTube</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+</html>
